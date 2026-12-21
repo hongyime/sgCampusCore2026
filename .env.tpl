@@ -1,0 +1,19 @@
+# Regenerate: op inject -i .env.tpl -o .env
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=op://Personal/env-sgcampuscore2026/NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY
+CLERK_SECRET_KEY=op://Personal/env-sgcampuscore2026/CLERK_SECRET_KEY
+NEXT_PUBLIC_CONVEX_URL=op://Personal/env-sgcampuscore2026/NEXT_PUBLIC_CONVEX_URL
+CAMPUSCORE_SCHOOL_CODE=op://Personal/env-sgcampuscore2026/CAMPUSCORE_SCHOOL_CODE
+CAMPUSCORE_ADMIN_ALLOWLIST=op://Personal/env-sgcampuscore2026/CAMPUSCORE_ADMIN_ALLOWLIST
+CSAM_SCAN_ENABLED=op://Personal/env-sgcampuscore2026/CSAM_SCAN_ENABLED
+TELEGRAM_WEBHOOK_SECRET=op://Personal/env-sgcampuscore2026/TELEGRAM_WEBHOOK_SECRET
+NEXT_PUBLIC_APP_URL=op://Personal/env-sgcampuscore2026/NEXT_PUBLIC_APP_URL
+CONVEX_DEPLOY_KEY=op://Personal/env-sgcampuscore2026/CONVEX_DEPLOY_KEY
+CLERK_FRONTEND_API_URL=op://Personal/env-sgcampuscore2026/CLERK_FRONTEND_API_URL
+TELEGRAM_BOT_TOKEN=op://Personal/env-sgcampuscore2026/TELEGRAM_BOT_TOKEN
+TELEGRAM_CHANNEL_ID=op://Personal/env-sgcampuscore2026/TELEGRAM_CHANNEL_ID
+GROQ_API_KEY=op://Personal/env-sgcampuscore2026/GROQ_API_KEY
+LLM_BASE_URL=op://Personal/env-sgcampuscore2026/LLM_BASE_URL
+RESEND_API_KEY=op://Personal/env-sgcampuscore2026/RESEND_API_KEY
+RESEND_FROM_EMAIL=op://Personal/env-sgcampuscore2026/RESEND_FROM_EMAIL
+RESEND_ESCALATION_TO=op://Personal/env-sgcampuscore2026/RESEND_ESCALATION_TO
+NSFW_MODEL_URL=op://Personal/env-sgcampuscore2026/NSFW_MODEL_URL
